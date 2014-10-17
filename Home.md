@@ -9,10 +9,9 @@ BUILD INSTRUCTIONS
   1.2. node.js
   1.3. r.js (from npm)
   1.4. ruby version 2.5.3
-  1.5. compass
-  1.6. zen-grids
+  1.5. compass 0.12.7 (latest build requires the latest version of sass)
+  1.6. sass 3.2.19 (latest build has problems with Foundation 5)
+  1.7. zen-grids
 
 2. cd into the app directory and run `compass compile'
 3. cd back to the project root directory and run `build.sh'.
-
-NOTE: If you only wish to convert the data (as the app can be run from the app folder for debug purposes) then use the command ../builddata.sh from the project root directory.
