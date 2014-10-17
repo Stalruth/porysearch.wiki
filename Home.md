@@ -8,7 +8,7 @@ BUILD INSTRUCTIONS
   * Rhino
   * node.js
   * r.js (from npm)
-  * ruby version
+  * ruby
   * compass 0.12.7 (latest build requires the latest version of sass)
   * sass 3.2.19 (latest build has problems with Foundation 5)
   * zen-grids
