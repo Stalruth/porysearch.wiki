@@ -1,11 +1,11 @@
 Welcome to the pokestats wiki!
+I'm still working on this, and I'm nowhere near done, I promise!
 
 ==================
 BUILD INSTRUCTIONS
 ==================
 
 1. Ensure the following programs are installed on the building machine:
-  * Rhino
   * node.js
   * r.js (from npm)
   * ruby
