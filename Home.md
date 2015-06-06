@@ -1,4 +1,4 @@
-Welcome to the pokestats wiki!
+Welcome to the Porysearch wiki!
 
 I'm still working on this, and I'm nowhere near done, I promise!
 
@@ -14,8 +14,13 @@ BUILD INSTRUCTIONS
   * sass
   * zen-grids
   * postcss CLI with Autoprefixer
-2. cd to the project root directory and run `build.sh'.
+2. cd to the project root directory
+3. Run `config.sh'
+4. Run `build.sh'
 
 DEV INSTRUCTIONS
 ================
-^probably ^why ^you're ^here
+(AKA probably why you're here)
+
+You need the following tools to work on this properly, in addition to those listed above:
+  * bower
