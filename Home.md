@@ -10,8 +10,12 @@ BUILD INSTRUCTIONS
   * node.js
   * r.js (from npm)
   * ruby
-  * compass 0.12.7 (latest build requires the latest version of sass)
-  * sass 3.2.19 (latest build has problems with Foundation 5)
+  * compass
+  * sass
   * zen-grids
-2. cd into the app directory and run `compass compile'
-3. cd back to the project root directory and run `build.sh'.
+  * postcss CLI with Autoprefixer
+2. cd to the project root directory and run `build.sh'.
+
+DEV INSTRUCTIONS
+================
+^probably ^why ^you're ^here
